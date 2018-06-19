@@ -1,17 +1,20 @@
-Welcome to the KeyGen wiki!
+# KeyGen
+==========
+
+A cross-platform password-generator.
 
 >*vcpkg recommended*
 
-# Dependencies
+### Dependencies
 
  - Boost Program Options
  - Microsoft Guidelines Support Library
 
-# Dev Dependencies
+### Dev Dependencies
 
  - Google Test
 
-# Building on Linux with VCPKG:
+### Building on Linux with VCPKG:
 
 ```bash
 vcpkg install ms-gsl boost gtest
