@@ -1,5 +1,5 @@
 # KeyGen
-==========
+===
 
 A cross-platform password-generator.
 
