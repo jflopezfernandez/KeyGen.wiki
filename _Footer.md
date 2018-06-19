@@ -1,3 +1,6 @@
+
+<br />
+
 <p align="center">
   <footer class="centered">
     <a href="https://cmake.org/">CMake</a> |
@@ -7,7 +10,7 @@
   </footer>
 </p>
 
-<br /><hr /><br />``
+<br />
 
 <p align="center">
   <img src="https://www.gnu.org/graphics/gplv3-127x51.png" alt="GPLv3 Logo" />
